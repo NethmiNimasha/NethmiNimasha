@@ -102,7 +102,7 @@ Explore my repositories to discover my academic projects, coding exercises, and 
 ## 🌱 Currently Focusing On
 
 * Strengthening Data Structures and Algorithms
-* Improving JavaScript and React skills
+* Improving Java and devops skills
 * Building full-stack web applications
 * Learning software engineering best practices
 * Preparing for Software Engineering internship opportunities
